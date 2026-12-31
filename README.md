@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [0495-teemo-attacking](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0495-teemo-attacking) |
 | [0500-keyboard-row](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0500-keyboard-row) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0392-is-subsequence) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Linked List
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0190-reverse-bits) |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [3011-find-if-array-can-be-sorted](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3011-find-if-array-can-be-sorted) |
 ## Tree
 |  |
@@ -387,8 +391,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 ## Segment Tree
 |  |
 | ------- |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3501-maximize-active-section-with-trade-ii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
