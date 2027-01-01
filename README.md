@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0412-fizz-buzz) |
 | [0836-rectangle-overlap](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0836-rectangle-overlap) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3001-minimum-moves-to-capture-the-queen) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0383-ransom-note) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -212,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0349-intersection-of-two-arrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -259,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/0287-find-the-duplicate-number) |
 | [3011-find-if-array-can-be-sorted](https://github.com/Sudhanshuraj1037/Solved_leetcode_QnS/tree/master/3011-find-if-array-can-be-sorted) |
 ## Tree
